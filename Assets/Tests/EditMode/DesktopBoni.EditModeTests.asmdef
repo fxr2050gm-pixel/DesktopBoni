@@ -1,0 +1,8 @@
+{
+  "name": "DesktopBoni.EditModeTests",
+  "rootNamespace": "DesktopBoni.Tests",
+  "references": ["DesktopBoni.Runtime", "VRM10", "UniGLTF", "UniGLTF.Utils"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

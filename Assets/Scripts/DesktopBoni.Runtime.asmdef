@@ -1,0 +1,6 @@
+{
+  "name": "DesktopBoni.Runtime",
+  "rootNamespace": "DesktopBoni",
+  "references": ["VRM10", "UniGLTF", "UniGLTF.Utils"],
+  "autoReferenced": true
+}

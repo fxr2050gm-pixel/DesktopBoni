@@ -1,0 +1,6 @@
+{
+  "name": "DesktopBoni.Editor",
+  "references": ["DesktopBoni.Runtime", "VRM10", "UniGLTF", "UniGLTF.Utils"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

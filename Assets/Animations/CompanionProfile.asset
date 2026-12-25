@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acd69564d3809a541843938ae4754855, type: 3}
+  m_Name: CompanionProfile
+  m_EditorClassIdentifier: DesktopBoni.Runtime::DesktopBoni.Character.CharacterAnimationProfile
+  idle: {fileID: 7994627924475153551, guid: 73544e9240f12a545ab3df1604a31fdc, type: 3}
+  walk: {fileID: -7003542030617561338, guid: 73544e9240f12a545ab3df1604a31fdc, type: 3}
+  drag: {fileID: -3659967873887649963, guid: 73544e9240f12a545ab3df1604a31fdc, type: 3}
+  fall: {fileID: -3659967873887649963, guid: 73544e9240f12a545ab3df1604a31fdc, type: 3}
+  sit: {fileID: -6676812269523803463, guid: 73544e9240f12a545ab3df1604a31fdc, type: 3}
+  idleVariation: {fileID: 6476497563760123848, guid: 73544e9240f12a545ab3df1604a31fdc, type: 3}
