@@ -1,34 +1,40 @@
-# DesktopBoni 0.1.0
+# DesktopBoni
 
-Compañero de escritorio 3D para Windows 11 x64. Cargá tu propio personaje VRM, arrastralo por el escritorio o dejalo caminar, descansar y sentarse en ventanas.
+Un compañero 3D para el escritorio de Windows 11. Elegí un avatar VRM, arrastralo entre monitores y dejá que camine, descanse o se siente en el borde de una ventana.
 
-## Primer inicio
+**[Descargar para Windows x64 · v0.1.0 · ZIP de 46,5 MB](https://github.com/fxr2050gm-pixel/DesktopBoni/releases/download/v0.1.0/DesktopBoni-0.1.0-Windows-x64.zip)** · [Notas de versión](https://github.com/fxr2050gm-pixel/DesktopBoni/releases/latest) · [Cambios](CHANGELOG.md)
 
-1. Descargá **DesktopBoni-0.1.0-Windows-x64.zip** en [Releases](https://github.com/fxr2050gm-pixel/DesktopBoni/releases/tag/v0.1.0).
-2. Extraé la carpeta completa en una ubicación con permiso de escritura. Conservá juntos el ejecutable, las bibliotecas y las carpetas.
-3. Abrí **DesktopBoni.exe**. En Configuración → Modelo, pulsá **Elegir archivo VRM**. Usá un VRM 0.x o 1.0 Humanoid local, con texturas de hasta 2048 × 2048.
-4. Cerrá Configuración. Arrastrá el personaje con el botón izquierdo y usá el derecho para abrir su menú. Ctrl+Alt+B recupera el panel. Ctrl+Alt+Q cierra la aplicación.
+## Empezá en tres pasos
 
-El personaje, las animaciones base de Quaternius y los controles de escritorio funcionan sin instalar Unity ni configurar la IA. No se incluyen avatares, voces clonadas ni bibliotecas privadas de animaciones. Las expresiones y los movimientos disponibles dependen del avatar y los clips asignados.
+1. Extraé **todo el ZIP** en una carpeta donde puedas guardar archivos.
+2. Abrí `DesktopBoni.exe` y pulsá **Elegir archivo VRM** en Configuración → Modelo.
+3. Seleccioná tu propio avatar Humanoid VRM 0.x o 1.0 con texturas de hasta 2048 × 2048. Cerrá Configuración para dejarlo explorar el escritorio.
 
-## Funciones opcionales
+El ZIP incluye las animaciones base de Quaternius. El avatar se elige desde tu equipo. Para usar el personaje sin IA alcanza con el ZIP y tu VRM.
 
-- **Chat**. Instalá Python 3.9 o superior con python.exe en PATH. En IA y personalidad elegí LM Studio (localhost, puerto 1234), Ollama (11434), DeepSeek o Gemini. Verificá la conexión, elegí el modelo y guardá. Los servidores y modelos locales se instalan por separado. Al salir, DesktopBoni intenta descargar de memoria los modelos locales usados, incluso si otra aplicación comparte esa instancia.
-- **Visión**. Requiere un modelo compatible. Las capturas se procesan en memoria. Si habilitás visión remota, la imagen del monitor seleccionado se envía al proveedor. Revisá los permisos de visión automática antes de activarla.
-- **Voz**. ElevenLabs necesita tu propia clave y Voice ID. La lectura envía el diálogo al proveedor, incluso con un modelo de chat local, y consume créditos. Configurá los límites antes de usarla. Silenciar el volumen no desactiva las consultas.
-- **Dictado en español**. Colocá whisper-cli.exe de whisper.cpp, sus DLL y ggml-base.bin en UserData/Whisper. El dictado se incorpora al borrador.
-- **Animaciones**. La conversión de clips requiere el proyecto fuente y el Editor. La distribución portátil no incluye las rutas del equipo de desarrollo.
+| Acción | Control |
+| --- | --- |
+| Mover al personaje | Mantené el botón izquierdo y arrastrá |
+| Abrir el menú | Clic derecho sobre el personaje |
+| Recuperar los controles | Ctrl + Alt + B |
+| Cerrar la aplicación | Ctrl + Alt + Q |
 
-Los ajustes y perfiles se guardan en UserData junto al ejecutable. Las claves se guardan en el Administrador de credenciales de Windows. Para actualizar, cerrá la app y conservá tu carpeta UserData. No la compartas.
+## Personalizá tu compañero
+
+| Quiero… | Guía |
+| --- | --- |
+| Instalar o actualizar sin perder ajustes | [Instalación y respaldo](Docs/Installation.md) |
+| Ajustar tamaño, movimiento, rendimiento o expresiones | [Configuración](Docs/Configuration.md) |
+| Cambiar los clips de movimiento | [Animaciones](Docs/Animations.md) |
+| Conectar chat local o remoto, visión, dictado o voz | [IA y privacidad](Docs/AI-Providers.md) |
+| Resolver un problema | [Solución de problemas](Docs/Troubleshooting.md) |
+
+**Privacidad** · Los servicios remotos pueden recibir texto, imágenes o diálogo según las funciones que actives. ElevenLabs recibe el diálogo incluso si el chat usa un modelo local. Revisá los permisos antes de activar la visión automática.
 
 ## Desarrollo
 
-Usá Unity 6000.3.27f2 con soporte Windows x64 Mono, Git y conexión para resolver los paquetes, incluido UniVRM 0.131.4. Abrí Assets/Scenes/Desktop.unity. Con el Editor cerrado, desde PowerShell en la raíz del proyecto ejecutá:
+El proyecto usa Unity 6.3 LTS (6000.3.27f2), UniVRM 0.131.4 y Mono x64. La [guía de desarrollo](CONTRIBUTING.md) explica cómo compilar, ejecutar las pruebas y proponer cambios.
 
-```powershell
-.\Tools\Unity.ps1 -Action Test
-python -m unittest discover -s Tools/AIService -q
-.\Tools\Unity.ps1 -Action Build
-```
+[Informar un error o sugerir una función](https://github.com/fxr2050gm-pixel/DesktopBoni/issues/new/choose) · [Reportar una vulnerabilidad en privado](SECURITY.md) · [Créditos y derechos](CREDITS.md)
 
-El build queda en Artifacts/Windows. Si instalaste Unity en otra ruta, pasá -UnityPath con la ruta de Unity.exe. Algunas pruebas de integración requieren archivos externos y se omiten si faltan. Los recursos de terceros conservan sus [licencias](Licencias/).
+La licencia del código propio está pendiente. Se reservan los derechos sobre ese código.

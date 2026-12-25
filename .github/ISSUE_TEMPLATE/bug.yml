@@ -1,0 +1,37 @@
+name: Informar un error
+description: Describí un problema reproducible de DesktopBoni.
+title: "[Error] "
+body:
+  - type: markdown
+    attributes:
+      value: "Este informe es público. Quitá claves, conversaciones, nombres de usuario y rutas privadas. Para problemas de seguridad usá el canal privado de Security."
+  - type: input
+    id: version
+    attributes:
+      label: Versión de DesktopBoni
+      placeholder: "v0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows y entorno
+      description: Indicá versión de Windows y, si corresponde, monitores, escalado o proveedor de IA.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: |
+        1. Abrí la app.
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Qué pasó y qué esperabas
+      description: Indicá si ocurre siempre o solo a veces.
+    validations:
+      required: true

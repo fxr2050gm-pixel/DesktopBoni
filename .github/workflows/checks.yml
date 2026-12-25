@@ -1,0 +1,24 @@
+name: Verificación pública
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - name: Obtener código
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Revisar archivos públicos y enlaces
+        run: python Tools/Packaging/check_public.py
+      - name: Probar el servicio de IA con proveedores simulados
+        run: python -m unittest discover -s Tools/AIService -q

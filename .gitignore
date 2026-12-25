@@ -48,3 +48,16 @@ __pycache__/
 .env*
 *.pem
 *.key
+
+# Personal recordings, credentials, models and local packaging output
+*.mp4
+*.pfx
+*.gguf
+*.onnx
+*.exe
+*.bonianim.meta
+*.vrm.meta
+*.wav.meta
+*.mp3.meta
+*.unitypackage.meta
+AnimationTools.json

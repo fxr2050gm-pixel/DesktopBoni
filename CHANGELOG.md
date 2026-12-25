@@ -1,5 +1,10 @@
 # Cambios
 
+## Sin publicar
+
+- Guías de instalación, configuración, animaciones, IA y diagnóstico.
+- Plantillas de GitHub, informes privados de seguridad y revisión automática del repositorio.
+
 ## 0.1.0
 
 Primera versión pública para Windows x64.
